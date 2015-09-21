@@ -15,3 +15,7 @@ find . -type f -not -path "./.git/*" -exec sed -i 's/[ \t]*$//' "{}" ';'
 ```
 
 In retrospect, it would have been better to include "-not -path..." in the first command also.
+
+References:  
+[1] http://stackoverflow.com/questions/14372645/convert-dos2unix-line-endings-for-all-files-in-a-directory  
+[2] http://stackoverflow.com/questions/4438306/how-to-remove-trailing-whitespaces-with-sed  
